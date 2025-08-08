@@ -4,7 +4,7 @@ import img_1 from "../../public/01_about.jpg";
 
 const WhyChooseUs = () => {
   return (
-    <div className="w-full bg-blue-50 pt-30 pb-80 md:pb-30 px-4">
+    <div className="w-full  pt-30 pb-80 md:pb-30 px-4">
       <div className="max-w-6xl mx-auto flex flex-col-reverse md:flex-row  gap-12 lg:gap-28">
 
             {/* Image Section */}
